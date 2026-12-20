@@ -13075,6 +13075,69 @@
             "isHidden": false
         },
         {
+            "medalId": "medal_story_surfer_1",
+            "medalName": "“頂峰之景”",
+            "medalType": "storyMedal",
+            "slotId": 371,
+            "preMedalIdList": {},
+            "rarity": "T1",
+            "template": "CharStoryUnlock",
+            "unlockParam": [
+                "char_4052_surfer",
+                "story_surfer_set_1"
+            ],
+            "getMethod": "解鎖幹員尋瀾的幹員密錄《頂峰之景》",
+            "description": "為什麼義無反顧，因為想看的景色就在那裡。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": 1797321600,
+            "expireTimes": {},
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_story_kroos2_1",
+            "medalName": "“矇矓”",
+            "medalType": "storyMedal",
+            "slotId": 372,
+            "preMedalIdList": {},
+            "rarity": "T1",
+            "template": "CharStoryUnlock",
+            "unlockParam": [
+                "char_1021_kroos2",
+                "story_kroos2_set_1"
+            ],
+            "getMethod": "解鎖幹員寒芒克洛絲的幹員密錄《矇矓》",
+            "description": "開眼明察，閉目觀心。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": 1797321600,
+            "expireTimes": {},
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_story_beagle_1",
+            "medalName": "“小隊的盾牌”",
+            "medalType": "storyMedal",
+            "slotId": 373,
+            "preMedalIdList": {},
+            "rarity": "T1",
+            "template": "CharStoryUnlock",
+            "unlockParam": [
+                "char_122_beagle",
+                "story_beagle_set_1"
+            ],
+            "getMethod": "解鎖幹員米格魯的幹員密錄《小隊的盾牌》",
+            "description": "她會找到最適合自己的盾牌，她也一直會是小隊最堅實的盾牌。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": 1797321600,
+            "expireTimes": {},
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
             "medalId": "medal_sandbox_2_01",
             "medalName": "“明日的朝陽”",
             "medalType": "rogueMedal",
@@ -15469,6 +15532,147 @@
             "expireTimes": [
                 {
                     "start": 1797278400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_01",
+            "medalName": "錦標桂冠獎章",
+            "medalType": "activityMedal",
+            "slotId": 11,
+            "preMedalIdList": {},
+            "rarity": "T3",
+            "template": "PassStageSome",
+            "unlockParam": [
+                "3",
+                "act1football_ex04",
+                "1"
+            ],
+            "getMethod": "陣地足球錦標活動期間，完成關卡PF-EX-4",
+            "description": "陣地足球錦標中，為奪得錦標冠軍獎杯的隊伍頒發的獎章。\n在這場戰術與技巧的終極比拼中，您帶領的隊伍展現了最高的競技水準。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_02",
+            "medalName": "錦標新星獎章",
+            "medalType": "activityMedal",
+            "slotId": 12,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "PassStageSome",
+            "unlockParam": [
+                "3",
+                "act1football_04",
+                "1"
+            ],
+            "getMethod": "陣地足球錦標活動期間，完成關卡PF-4",
+            "description": "陣地足球錦標中，為成功從業餘組別晉級的隊伍頒發的獎章，以茲鼓勵。\n每一場比賽都同等重要，堅實的基礎才能保證勝利。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_03",
+            "medalName": "錦標突圍獎章",
+            "medalType": "activityMedal",
+            "slotId": 13,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "PassStageSome",
+            "unlockParam": [
+                "3",
+                "act1football_07",
+                "1"
+            ],
+            "getMethod": "陣地足球錦標活動期間，完成關卡PF-7",
+            "description": "陣地足球錦標中，為成功從職業組別晉級的隊伍頒發的獎章，以茲鼓勵。\n上下一心，為了最終的冠軍，大步前進！",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_04",
+            "medalName": "錦標風尚獎章",
+            "medalType": "activityMedal",
+            "slotId": 14,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "GotItemBeforeTime",
+            "unlockParam": [
+                "1",
+                "char_4171_wulfen@marthe#14",
+                "1798142400"
+            ],
+            "getMethod": "陣地足球錦標活動期間，獲得時裝躍動節拍",
+            "description": "陣地足球錦標中，隨賽事紀念時裝一同贈送的獎章。\n賽事的氛圍並不是只有開球之後才能感受到，賽前表演也能炒熱全場。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_05",
+            "medalName": "錦標攻勢獎章",
+            "medalType": "activityMedal",
+            "slotId": 15,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "Act1FootballScores",
+            "unlockParam": [
+                "act1football",
+                "5",
+                "3",
+                "act1football_tr01"
+            ],
+            "getMethod": "陣地足球錦標活動期間，累計5關的淨勝球數達到3（不包含教學關）",
+            "description": "陣地足球錦標中，為攻入了大量進球的隊伍頒發的獎章。\n“進球足夠多，勝利自然有”，在錦標賽的球場上，這句話就是真理。",
+            "advancedMedal": "medal_activity_act1football_055",
+            "originMedal": null,
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
                     "end": -1,
                     "type": "PERM"
                 }
@@ -38933,6 +39137,71 @@
             "isHidden": true
         },
         {
+            "medalId": "medal_hidden_50side_01",
+            "medalName": "“最佳拍檔”",
+            "medalType": "hiddenMedal",
+            "slotId": 35,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "GotCharsBeforeTime",
+            "unlockParam": [
+                "char_4215_buddy",
+                "1799092799"
+            ],
+            "getMethod": "泡影蒼霆活動期間，獲得幹員羅德島隱密隊",
+            "description": "您真幸運，幾乎沒有比政宗和義經更好的狩獵拍檔了。\n看，他們正在向您招手呢，還等什麼，出發吧，獵人。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": 1797321600,
+            "expireTimes": [
+                {
+                    "start": -1,
+                    "end": 1797321600,
+                    "type": "INIT"
+                },
+                {
+                    "start": 1799092799,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": true
+        },
+        {
+            "medalId": "medal_hidden_50side_02",
+            "medalName": "“月下雷鳴”",
+            "medalType": "hiddenMedal",
+            "slotId": 36,
+            "preMedalIdList": {},
+            "rarity": "T2",
+            "template": "PassStageSome",
+            "unlockParam": [
+                "3",
+                "act50side_01;act50side_02;act50side_03;act50side_04;act50side_05;act50side_06;act50side_07;act50side_08",
+                "8"
+            ],
+            "getMethod": "泡影蒼霆活動期間，以3星評價完成[競逐蒼霆]內的全部關卡（不包含教學關與劇情關）",
+            "description": "將軍與國主，少女與“異獸”，狩獵與宿命。\n您感覺自己像是做了一個夢，但夢中的一切，又如此真實。",
+            "advancedMedal": null,
+            "originMedal": null,
+            "displayTime": 1797321600,
+            "expireTimes": [
+                {
+                    "start": -1,
+                    "end": 1797321600,
+                    "type": "INIT"
+                },
+                {
+                    "start": 1799092799,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
+            "medalRewardGroup": {},
+            "isHidden": true
+        },
+        {
             "medalId": "medal_activity_11d0_075",
             "medalName": "憲兵隊突擊獎章",
             "medalType": "activityMedal",
@@ -41363,6 +41632,35 @@
             "originMedal": "medal_stage_sixstarpoint_03",
             "displayTime": -1,
             "expireTimes": {},
+            "medalRewardGroup": {},
+            "isHidden": false
+        },
+        {
+            "medalId": "medal_activity_act1football_055",
+            "medalName": "錦標攻勢獎章",
+            "medalType": "activityMedal",
+            "slotId": 15,
+            "preMedalIdList": null,
+            "rarity": "T2D5",
+            "template": "Act1FootballScores",
+            "unlockParam": [
+                "act1football",
+                "8",
+                "3",
+                "act1football_tr01"
+            ],
+            "getMethod": "陣地足球錦標活動期間，累計8關的淨勝球數達到3（不包含教學關）",
+            "description": null,
+            "advancedMedal": null,
+            "originMedal": "medal_activity_act1football_05",
+            "displayTime": -1,
+            "expireTimes": [
+                {
+                    "start": 1798142400,
+                    "end": -1,
+                    "type": "PERM"
+                }
+            ],
             "medalRewardGroup": {},
             "isHidden": false
         },
